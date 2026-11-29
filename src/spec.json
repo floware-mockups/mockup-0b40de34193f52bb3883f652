@@ -1,0 +1,281 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Consulta gli appuntamenti della biblioteca, gestisci le iscrizioni e verifica i posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "agenda-eventi",
+      "title": "Agenda eventi",
+      "description": "Prossimi eventi culturali e disponibilità dei posti.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni confermate",
+          "value": "74"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "10:00",
+          "Racconti di Lumo",
+          "Lettura",
+          "8"
+        ],
+        [
+          "14/06/2026",
+          "16:30",
+          "Laboratorio di carta Nubi",
+          "Laboratorio",
+          "3"
+        ],
+        [
+          "15/06/2026",
+          "11:00",
+          "Storie in cerchio Vela",
+          "Lettura",
+          "12"
+        ],
+        [
+          "16/06/2026",
+          "17:00",
+          "Piccola orchestra di Lumo",
+          "Musica",
+          "5"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Disegni tra le stelle",
+          "Laboratorio",
+          "9"
+        ],
+        [
+          "18/06/2026",
+          "18:00",
+          "Pagine in scena Nubi",
+          "Incontro",
+          "4"
+        ],
+        [
+          "19/06/2026",
+          "10:30",
+          "Suoni e parole Vela",
+          "Musica",
+          "7"
+        ],
+        [
+          "20/06/2026",
+          "16:00",
+          "Il club delle storie",
+          "Incontro",
+          "6"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti rimasti"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Iscrizioni ricevute e relativo stato per gli eventi in agenda.",
+      "metrics": [
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "12"
+        },
+        {
+          "label": "Confermate",
+          "value": "9"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Evento",
+        "Iscritto",
+        "Numero partecipanti",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "14/06/2026",
+          "Racconti di Lumo",
+          "Nubi 01",
+          "1",
+          "Confermata"
+        ],
+        [
+          "14/06/2026",
+          "Laboratorio di carta Nubi",
+          "Vela 02",
+          "2",
+          "In attesa"
+        ],
+        [
+          "15/06/2026",
+          "Storie in cerchio Vela",
+          "Lumo 03",
+          "1",
+          "Confermata"
+        ],
+        [
+          "16/06/2026",
+          "Piccola orchestra di Lumo",
+          "Nubi 04",
+          "3",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "Disegni tra le stelle",
+          "Vela 05",
+          "1",
+          "In attesa"
+        ],
+        [
+          "18/06/2026",
+          "Pagine in scena Nubi",
+          "Lumo 06",
+          "2",
+          "Confermata"
+        ],
+        [
+          "19/06/2026",
+          "Suoni e parole Vela",
+          "Nubi 07",
+          "1",
+          "Confermata"
+        ],
+        [
+          "20/06/2026",
+          "Il club delle storie",
+          "Vela 08",
+          "2",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Evento",
+        "Iscritto",
+        "Numero partecipanti",
+        "Stato"
+      ]
+    },
+    {
+      "id": "catalogo-eventi",
+      "title": "Catalogo attività",
+      "description": "Programma delle iniziative proposte dalla biblioteca e organizzate per categoria.",
+      "metrics": [
+        {
+          "label": "Categorie attive",
+          "value": "4"
+        },
+        {
+          "label": "Eventi ricorrenti",
+          "value": "3"
+        },
+        {
+          "label": "Posti medi disponibili",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Evento",
+        "Durata",
+        "Capienza",
+        "Sede"
+      ],
+      "rows": [
+        [
+          "Lettura",
+          "Racconti di Lumo",
+          "60 min",
+          "16",
+          "Sala Nubi"
+        ],
+        [
+          "Laboratorio",
+          "Laboratorio di carta Nubi",
+          "90 min",
+          "12",
+          "Atelier Vela"
+        ],
+        [
+          "Lettura",
+          "Storie in cerchio Vela",
+          "45 min",
+          "18",
+          "Sala Nubi"
+        ],
+        [
+          "Musica",
+          "Piccola orchestra di Lumo",
+          "75 min",
+          "14",
+          "Sala Vela"
+        ],
+        [
+          "Laboratorio",
+          "Disegni tra le stelle",
+          "60 min",
+          "15",
+          "Atelier Vela"
+        ],
+        [
+          "Incontro",
+          "Pagine in scena Nubi",
+          "60 min",
+          "20",
+          "Sala Nubi"
+        ],
+        [
+          "Musica",
+          "Suoni e parole Vela",
+          "50 min",
+          "16",
+          "Sala Vela"
+        ],
+        [
+          "Incontro",
+          "Il club delle storie",
+          "60 min",
+          "18",
+          "Sala Nubi"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Evento",
+        "Durata",
+        "Capienza",
+        "Sede"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
